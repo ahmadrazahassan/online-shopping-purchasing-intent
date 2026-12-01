@@ -1,0 +1,12 @@
+{
+  "rows_raw": 12330,
+  "columns_raw": 18,
+  "missing_values": 0,
+  "duplicates_removed": 125,
+  "duplicate_target_counts": {
+    "0": 125
+  },
+  "rows_clean": 12205,
+  "positive_rate_raw": 0.15474452554744525,
+  "positive_rate_clean": 0.15632937320770177
+}

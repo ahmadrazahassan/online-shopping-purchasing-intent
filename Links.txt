@@ -1,0 +1,20 @@
+PROJECT LINKS - Online Shopper Purchase Prediction
+==================================================
+
+1. Dataset source (original, official)
+   UCI Machine Learning Repository - Online Shoppers Purchasing Intention Dataset (id 468)
+   https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+   DOI: https://doi.org/10.24432/C5F88Q
+
+2. Presentation video (Google Drive, sharing = Restricted, viewer access for the teacher only)
+   [PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]
+
+3. GitHub repository
+   [PASTE YOUR GITHUB REPOSITORY LINK HERE]
+
+4. Other relevant links
+   - Original study that introduced the dataset (Sakar et al., 2019):
+     https://doi.org/10.1007/s00521-018-3523-0
+   - scikit-learn documentation: https://scikit-learn.org/stable/
+   - XGBoost documentation:      https://xgboost.readthedocs.io/
+   - SHAP documentation:         https://shap.readthedocs.io/

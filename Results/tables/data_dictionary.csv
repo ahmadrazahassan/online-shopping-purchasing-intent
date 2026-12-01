@@ -1,0 +1,19 @@
+,dtype,role,unique values,description
+Administrative,int64,numeric,27,"Number of administrative pages visited (account, login, settings)"
+Administrative_Duration,float64,numeric,3335,Total seconds spent on administrative pages
+Informational,int64,numeric,17,"Number of informational pages visited (about, contact, shipping info)"
+Informational_Duration,float64,numeric,1258,Total seconds spent on informational pages
+ProductRelated,int64,numeric,311,Number of product-related pages visited
+ProductRelated_Duration,float64,numeric,9551,Total seconds spent on product-related pages
+BounceRates,float64,numeric,1872,Average bounce rate of visited pages (share of visits that leave after that single page)
+ExitRates,float64,numeric,4777,Average exit rate of visited pages (share of page views that were the last in a session)
+PageValues,float64,numeric,2704,Average Google Analytics 'page value' of visited pages (value of pages seen before a transaction)
+SpecialDay,float64,numeric,6,Closeness of the visit date to a special day such as Valentine's Day (0-1)
+Month,str,categorical,10,Month of the visit (Jan and Apr are absent from the data)
+OperatingSystems,int64,categorical,8,Operating system of the visitor (integer-coded category)
+Browser,int64,categorical,13,Browser of the visitor (integer-coded category)
+Region,int64,categorical,9,Geographic region of the visitor (integer-coded category)
+TrafficType,int64,categorical,20,"Traffic source, e.g. direct, banner, SMS (integer-coded category)"
+VisitorType,str,categorical,3,"Returning_Visitor, New_Visitor or Other"
+Weekend,bool,categorical,2,Whether the session took place on a weekend
+Revenue,bool,target,2,TARGET - whether the session ended with a purchase

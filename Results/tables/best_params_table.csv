@@ -1,0 +1,8 @@
+Model,Best hyper-parameters
+Dummy (Baseline),-
+Logistic Regression,"C=0.07459, class_weight=None, l1_ratio=0.5"
+Decision Tree,"min_samples_split=2, min_samples_leaf=100, max_depth=None, criterion=gini, class_weight=balanced, ccp_alpha=0"
+Random Forest,"n_estimators=500, min_samples_leaf=2, max_features=sqrt, max_depth=12, class_weight=None"
+K-Nearest Neighbors,"weights=distance, p=2, n_neighbors=41"
+Gradient Boosting,"learning_rate=0.02411, max_depth=5, max_features=sqrt, min_samples_leaf=5, n_estimators=359, subsample=1"
+XGBoost,"colsample_bytree=0.654, gamma=2, learning_rate=0.01375, max_depth=4, min_child_weight=3, n_estimators=474, reg_lambda=0.3169, scale_pos_weight=2, subsample=0.9892"

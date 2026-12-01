@@ -1,0 +1,29 @@
+DATA PROVENANCE CHECK - Online Shoppers Purchasing Intention Dataset
+Date: 2026-11-28
+
+Official file used by the project : Dataset/online_shoppers_intention.csv
+Source                             : UCI Machine Learning Repository, id 468 (doi:10.24432/C5F88Q)
+SHA-256                            : b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+Shape                              : 12330 rows x 18 columns
+
+Candidate copies found in the project folder:
+  - online_shoppers_intention.csv (Kaggle copy, project root)
+      SHA-256 b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+      -> IDENTICAL (byte-for-byte)
+  - archive.zip (Kaggle download)
+      SHA-256 b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+      -> IDENTICAL (byte-for-byte)
+  - archive (1).zip (Kaggle download)
+      SHA-256 b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+      -> IDENTICAL (byte-for-byte)
+  - online+shoppers+purchasing+intention+dataset (2).zip (UCI download)
+      SHA-256 b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+      -> IDENTICAL (byte-for-byte)
+  - dataset_ (OpenML ARFF format, 12330 rows, target column named 'class')
+      -> SAME 12,330 RECORDS (identical rows, different order/format)
+
+Conclusion:
+  All copies contain exactly the same 12,330 sessions as the official UCI file. They are
+  mirrors of one dataset, not additional data. Merging them would duplicate every session,
+  place identical rows in both the training and the test set (data leakage) and inflate the
+  scores. The project therefore uses only the official UCI file as its single source of truth.

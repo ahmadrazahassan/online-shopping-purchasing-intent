@@ -1,0 +1,34 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Working files (builders, logs, downloads) - kept locally, not part of the submission
+_working/
+Submission/
+VIVA_PREPARATION.md
+VIDEO_CODE_WALKTHROUGH.md
+
+# Course material and duplicate dataset downloads kept in the project root
+ML Project.pdf
+Submission instructions.pdf
+*.jpeg
+archive*.zip
+dataset_
+online+shoppers+purchasing+intention+dataset*.zip
+/online_shoppers_intention.csv
+Online_Shoppers_ML_Starter*/
+Online_Shoppers_ML_Starter*.zip
+
+# Office lock files
+~$*
+
+# Working copy of report prose for humanizing (not a deliverable)
+Report/Prose_for_humanizing.txt
+
+# Executed copies written by Run_Project.bat
+Results/ML_Project_*_run.ipynb
+
+# Screenshots pasted while working (not part of the project)
+image-*.png

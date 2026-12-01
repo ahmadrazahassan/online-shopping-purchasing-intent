@@ -1,0 +1,80 @@
+{
+  "selected_model": "Random Forest",
+  "selection_rule": "highest mean 5-fold CV PR-AUC on the training set",
+  "decision_threshold": 0.3510760722774785,
+  "hyper_parameters": {
+    "model__n_estimators": 500,
+    "model__min_samples_leaf": 2,
+    "model__max_features": "sqrt",
+    "model__max_depth": 12,
+    "model__class_weight": null
+  },
+  "test_metrics": {
+    "Threshold": 0.3510760722774785,
+    "Accuracy": 0.8918623702894594,
+    "Balanced Acc.": 0.8240890986036618,
+    "Precision": 0.6345565749235474,
+    "Recall": 0.7255244755244755,
+    "Specificity": 0.9226537216828479,
+    "F1": 0.6769983686786297,
+    "MCC": 0.6143896380944112,
+    "ROC-AUC": 0.9275901283182837,
+    "PR-AUC": 0.7401834104097236,
+    "Brier": 0.07054041001990591,
+    "TP": 415.0,
+    "FP": 239.0,
+    "TN": 2851.0,
+    "FN": 157.0
+  },
+  "input_features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "dataset": {
+    "source": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "doi": "https://doi.org/10.24432/C5F88Q",
+    "rows_raw": 12330,
+    "columns_raw": 18,
+    "missing_values": 0,
+    "duplicates_removed": 125,
+    "duplicate_target_counts": {
+      "0": 125
+    },
+    "rows_clean": 12205,
+    "positive_rate_raw": 0.15474452554744525,
+    "positive_rate_clean": 0.15632937320770177
+  },
+  "split": {
+    "test_size": 0.3,
+    "stratified": true,
+    "random_state": 42
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2"
+  }
+}

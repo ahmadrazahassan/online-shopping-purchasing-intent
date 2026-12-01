@@ -1,0 +1,47 @@
+{
+  "Dummy (Baseline)": {},
+  "Logistic Regression": {
+    "model__C": 0.0745934328572655,
+    "model__class_weight": null,
+    "model__l1_ratio": 0.5
+  },
+  "Decision Tree": {
+    "model__min_samples_split": 2,
+    "model__min_samples_leaf": 100,
+    "model__max_depth": null,
+    "model__criterion": "gini",
+    "model__class_weight": "balanced",
+    "model__ccp_alpha": 0.0
+  },
+  "Random Forest": {
+    "model__n_estimators": 500,
+    "model__min_samples_leaf": 2,
+    "model__max_features": "sqrt",
+    "model__max_depth": 12,
+    "model__class_weight": null
+  },
+  "K-Nearest Neighbors": {
+    "model__weights": "distance",
+    "model__p": 2,
+    "model__n_neighbors": 41
+  },
+  "Gradient Boosting": {
+    "model__learning_rate": 0.024112898115291985,
+    "model__max_depth": 5,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 5,
+    "model__n_estimators": 359,
+    "model__subsample": 1.0
+  },
+  "XGBoost": {
+    "model__colsample_bytree": 0.6540303959261946,
+    "model__gamma": 2.0,
+    "model__learning_rate": 0.013752099014456887,
+    "model__max_depth": 4,
+    "model__min_child_weight": 3,
+    "model__n_estimators": 474,
+    "model__reg_lambda": 0.31690102012239296,
+    "model__scale_pos_weight": 2.0,
+    "model__subsample": 0.9892042219009782
+  }
+}

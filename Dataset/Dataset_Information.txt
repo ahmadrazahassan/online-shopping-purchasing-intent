@@ -1,0 +1,70 @@
+DATASET INFORMATION
+===================
+
+Name        : Online Shoppers Purchasing Intention Dataset
+Provider    : UCI Machine Learning Repository (dataset id 468)
+Source page : https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+Direct file : https://archive.ics.uci.edu/static/public/468/online+shoppers+purchasing+intention+dataset.zip
+DOI         : https://doi.org/10.24432/C5F88Q
+Creators    : C. Okan Sakar, Yomi Kastro (donated 2018)
+Licence     : Creative Commons Attribution 4.0 International (CC BY 4.0) - free to use with attribution
+File used   : Dataset/online_shoppers_intention.csv
+SHA-256     : b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9
+
+Original paper describing the data:
+  C. O. Sakar, S. O. Polat, M. Katircioglu, and Y. Kastro, "Real-time prediction of online shoppers'
+  purchasing intention using multilayer perceptron and LSTM recurrent neural networks,"
+  Neural Computing and Applications, vol. 31, no. 10, pp. 6893-6908, 2019. doi:10.1007/s00521-018-3523-0
+
+PURPOSE
+-------
+Each row is one browsing session on an online retailer's website, aggregated from Google Analytics
+over a one-year period. Each session belongs to a different user, so the data are not biased towards a
+specific campaign, day or person. The task is to predict whether the session ends with a purchase.
+
+SIZE (course requirement: >= 10,000 rows and >= 10 features)
+----
+Rows            : 12,330 sessions                          -> requirement met
+Input features  : 17 (10 numeric, 7 categorical/binary)    -> requirement met
+Target          : Revenue (TRUE = purchase, FALSE = no purchase)
+Missing values  : 0
+Exact duplicates: 125 (all one-page bounce sessions without purchase) - removed before splitting
+After cleaning  : 12,205 sessions, 1,908 purchases (15.63 %), 10,297 non-purchases (84.37 %)
+
+ATTRIBUTES
+----------
+Numeric
+  Administrative            Number of administrative pages visited (account, login, settings)
+  Administrative_Duration   Total seconds spent on administrative pages
+  Informational             Number of informational pages visited (about us, contact, shipping)
+  Informational_Duration    Total seconds spent on informational pages
+  ProductRelated            Number of product-related pages visited
+  ProductRelated_Duration   Total seconds spent on product-related pages
+  BounceRates               Average bounce rate of the visited pages (Google Analytics)
+  ExitRates                 Average exit rate of the visited pages (Google Analytics)
+  PageValues                Average page value of the visited pages (Google Analytics; value of pages
+                            that preceded completed transactions)
+  SpecialDay                Closeness of the visit date to a special day such as Mother's Day or
+                            Valentine's Day (0 = not close, 1 = the most relevant day)
+Categorical / binary
+  Month                     Month of the visit (10 values; January and April are absent)
+  OperatingSystems          Operating system (integer-coded category, 8 values)
+  Browser                   Browser (integer-coded category, 13 values)
+  Region                    Geographic region (integer-coded category, 9 values)
+  TrafficType               Traffic source, e.g. direct, banner, SMS (integer-coded category, 20 values)
+  VisitorType               Returning_Visitor, New_Visitor or Other
+  Weekend                   Whether the session took place on a weekend (TRUE/FALSE)
+Target
+  Revenue                   Whether the session ended with a purchase (TRUE/FALSE)
+
+DATA PROVENANCE
+---------------
+Copies of the same data are published on Kaggle and OpenML. All copies present in the project folder
+were compared with the official UCI file (SHA-256 hashes and a row-by-row comparison) and found to be
+identical (see Data_Provenance_Check.txt). Only the official UCI file is used, because merging the
+copies would duplicate every session and leak test rows into training.
+
+HOW TO OBTAIN THE FILE AGAIN
+----------------------------
+The notebook loads Dataset/online_shoppers_intention.csv. If the file is missing, the function
+shopper.data.load_raw_dataset() downloads the official archive from the UCI repository automatically.
