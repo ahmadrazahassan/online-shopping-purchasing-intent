@@ -10,7 +10,7 @@ PROJECT LINKS - Online Shopper Purchase Prediction
    [PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]
 
 3. GitHub repository
-   [PASTE YOUR GITHUB REPOSITORY LINK HERE]
+   https://github.com/ahmadrazahassan/online-shopping-purchasing-intent
 
 4. Other relevant links
    - Original study that introduced the dataset (Sakar et al., 2019):
